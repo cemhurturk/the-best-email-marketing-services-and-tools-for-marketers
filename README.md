@@ -51,6 +51,7 @@ However, with so many email marketing services and tools available, it can be di
 - [Alibaba](https://www.alibabacloud.com/campaign/enterprise-message)
 - [Amazon SES](https://aws.amazon.com/ses/)
 - [Elasticemail](https://elasticemail.com/)
+- [Elma](https://elma.sh/)
 - [Mailgun](https://www.mailgun.com/)
 - [Mailjet](https://www.mailjet.com/)
 - [Pharos.email](https://pharos.email/)
