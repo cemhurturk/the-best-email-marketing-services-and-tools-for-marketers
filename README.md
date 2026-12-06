@@ -25,6 +25,7 @@ However, with so many email marketing services and tools available, it can be di
 - [Omnisend](https://www.omnisend.com/)
 - [Ontraport](https://ontraport.com/)
 - [OptiPub](https://www.optipub.com/)
+- [Poptin](https://www.poptin.com/)
 - [ReachMail](https://reachmail.com/)
 - [Sendloop](https://sendloop.com/)
 - [Sequenzy](https://sequenzy.com/)
