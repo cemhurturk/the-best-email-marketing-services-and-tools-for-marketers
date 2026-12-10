@@ -64,6 +64,7 @@ However, with so many email marketing services and tools available, it can be di
 
 - [CampaignKit](https://campaignkit.cc)
 - [Cleanify](https://cleanify.io/)
+- [FairValid](https://fairvalid.com/)
 - [Heybounce](https://www.heybounce.io)
 - [Kickbox](https://kickbox.com/)
 - [Never Bounce](https://neverbounce.com)
