@@ -67,6 +67,7 @@ However, with so many email marketing services and tools available, it can be di
 - [Heybounce](https://www.heybounce.io)
 - [Kickbox](https://kickbox.com/)
 - [Never Bounce](https://neverbounce.com)
+- [ValidEmail](https://validemail.net/)
 
 ## Email Delivery Health & Reputation Monitoring Services
 
