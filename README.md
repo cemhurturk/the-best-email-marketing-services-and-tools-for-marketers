@@ -117,6 +117,7 @@ However, with so many email marketing services and tools available, it can be di
 
 - [CSS Inliner Tool](https://templates.mailchimp.com/resources/inline-css/)
 - [Responsive Email Inliner Tool](https://htmlemail.io/inline/)
+- [Scheduled Sheet Reports](https://addons.greatwork.company/sheets-email-reports)
 
 ## Email Marketing & Email Delivery Events
 
