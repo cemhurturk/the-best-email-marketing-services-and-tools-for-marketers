@@ -84,6 +84,7 @@ However, with so many email marketing services and tools available, it can be di
 - [Make](https://www.make.com/)
 - [n8n](https://n8n.io/)
 - [Zapier](https://zapier.com/)
+- [WareRushAI](https://warerushai.com/) - Unified e-commerce customer service inbox (Amazon, Allegro, eMAG, Kaufland, Shopify, email) with AI reply suggestions and automated post-purchase parcel & order notifications.
 
 ## Drag-n-Drop Email Builders & Coding Platforms
 
